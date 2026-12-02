@@ -1,0 +1,848 @@
+[
+ {
+  "word": "In",
+  "start": 0.06,
+  "end": 0.306,
+  "f": 2
+ },
+ {
+  "word": "January",
+  "start": 0.306,
+  "end": 1.046,
+  "f": 9
+ },
+ {
+  "word": "1962,",
+  "start": 1.046,
+  "end": 3.263,
+  "f": 31
+ },
+ {
+  "word": "three",
+  "start": 3.263,
+  "end": 3.51,
+  "f": 98
+ },
+ {
+  "word": "schoolgirls",
+  "start": 3.51,
+  "end": 4.002,
+  "f": 105
+ },
+ {
+  "word": "in",
+  "start": 4.002,
+  "end": 4.249,
+  "f": 120
+ },
+ {
+  "word": "Tanganyika",
+  "start": 4.249,
+  "end": 5.234,
+  "f": 127
+ },
+ {
+  "word": "started",
+  "start": 5.234,
+  "end": 5.727,
+  "f": 157
+ },
+ {
+  "word": "laughing,",
+  "start": 5.727,
+  "end": 6.22,
+  "f": 172
+ },
+ {
+  "word": "and",
+  "start": 6.44,
+  "end": 6.73,
+  "f": 193
+ },
+ {
+  "word": "could",
+  "start": 6.73,
+  "end": 7.02,
+  "f": 202
+ },
+ {
+  "word": "not",
+  "start": 7.02,
+  "end": 7.31,
+  "f": 211
+ },
+ {
+  "word": "stop.",
+  "start": 7.31,
+  "end": 7.6,
+  "f": 219
+ },
+ {
+  "word": "It",
+  "start": 7.9,
+  "end": 8.165,
+  "f": 237
+ },
+ {
+  "word": "was",
+  "start": 8.165,
+  "end": 8.43,
+  "f": 245
+ },
+ {
+  "word": "not",
+  "start": 8.43,
+  "end": 8.695,
+  "f": 253
+ },
+ {
+  "word": "joy.",
+  "start": 8.695,
+  "end": 8.96,
+  "f": 261
+ },
+ {
+  "word": "The",
+  "start": 9.27,
+  "end": 9.558,
+  "f": 278
+ },
+ {
+  "word": "laughter",
+  "start": 9.558,
+  "end": 10.135,
+  "f": 287
+ },
+ {
+  "word": "came",
+  "start": 10.135,
+  "end": 10.423,
+  "f": 304
+ },
+ {
+  "word": "with",
+  "start": 10.423,
+  "end": 10.711,
+  "f": 313
+ },
+ {
+  "word": "tears,",
+  "start": 10.711,
+  "end": 10.999,
+  "f": 321
+ },
+ {
+  "word": "fainting,",
+  "start": 10.999,
+  "end": 11.575,
+  "f": 330
+ },
+ {
+  "word": "and",
+  "start": 11.575,
+  "end": 11.864,
+  "f": 347
+ },
+ {
+  "word": "panic.",
+  "start": 11.864,
+  "end": 12.44,
+  "f": 356
+ },
+ {
+  "word": "Within",
+  "start": 12.63,
+  "end": 13.23,
+  "f": 379
+ },
+ {
+  "word": "weeks,",
+  "start": 13.23,
+  "end": 13.53,
+  "f": 397
+ },
+ {
+  "word": "95",
+  "start": 13.53,
+  "end": 14.43,
+  "f": 406
+ },
+ {
+  "word": "of",
+  "start": 14.43,
+  "end": 14.73,
+  "f": 433
+ },
+ {
+  "word": "their",
+  "start": 14.73,
+  "end": 15.03,
+  "f": 442
+ },
+ {
+  "word": "school's",
+  "start": 15.03,
+  "end": 15.33,
+  "f": 451
+ },
+ {
+  "word": "159",
+  "start": 15.33,
+  "end": 17.13,
+  "f": 460
+ },
+ {
+  "word": "pupils",
+  "start": 17.13,
+  "end": 17.73,
+  "f": 514
+ },
+ {
+  "word": "were",
+  "start": 17.73,
+  "end": 18.03,
+  "f": 532
+ },
+ {
+  "word": "caught",
+  "start": 18.03,
+  "end": 18.33,
+  "f": 541
+ },
+ {
+  "word": "in",
+  "start": 18.33,
+  "end": 18.63,
+  "f": 550
+ },
+ {
+  "word": "laughing",
+  "start": 18.63,
+  "end": 19.23,
+  "f": 559
+ },
+ {
+  "word": "fits.",
+  "start": 19.23,
+  "end": 19.53,
+  "f": 577
+ },
+ {
+  "word": "Some",
+  "start": 19.71,
+  "end": 19.865,
+  "f": 591
+ },
+ {
+  "word": "laughed",
+  "start": 19.865,
+  "end": 20.02,
+  "f": 596
+ },
+ {
+  "word": "for",
+  "start": 20.02,
+  "end": 20.175,
+  "f": 601
+ },
+ {
+  "word": "hours.",
+  "start": 20.175,
+  "end": 20.33,
+  "f": 605
+ },
+ {
+  "word": "A",
+  "start": 20.61,
+  "end": 20.808,
+  "f": 618
+ },
+ {
+  "word": "few,",
+  "start": 20.808,
+  "end": 21.005,
+  "f": 624
+ },
+ {
+  "word": "by",
+  "start": 21.005,
+  "end": 21.203,
+  "f": 630
+ },
+ {
+  "word": "some",
+  "start": 21.203,
+  "end": 21.4,
+  "f": 636
+ },
+ {
+  "word": "accounts,",
+  "start": 21.4,
+  "end": 21.795,
+  "f": 642
+ },
+ {
+  "word": "for",
+  "start": 21.795,
+  "end": 21.992,
+  "f": 654
+ },
+ {
+  "word": "days.",
+  "start": 21.992,
+  "end": 22.19,
+  "f": 660
+ },
+ {
+  "word": "On",
+  "start": 22.4,
+  "end": 22.74,
+  "f": 672
+ },
+ {
+  "word": "March",
+  "start": 22.74,
+  "end": 23.079,
+  "f": 682
+ },
+ {
+  "word": "18,",
+  "start": 23.079,
+  "end": 23.758,
+  "f": 692
+ },
+ {
+  "word": "the",
+  "start": 23.758,
+  "end": 24.098,
+  "f": 713
+ },
+ {
+  "word": "school",
+  "start": 24.098,
+  "end": 24.438,
+  "f": 723
+ },
+ {
+  "word": "gave",
+  "start": 24.438,
+  "end": 24.777,
+  "f": 733
+ },
+ {
+  "word": "up",
+  "start": 24.777,
+  "end": 25.117,
+  "f": 743
+ },
+ {
+  "word": "and",
+  "start": 25.117,
+  "end": 25.456,
+  "f": 754
+ },
+ {
+  "word": "closed",
+  "start": 25.456,
+  "end": 25.796,
+  "f": 764
+ },
+ {
+  "word": "its",
+  "start": 25.796,
+  "end": 26.135,
+  "f": 774
+ },
+ {
+  "word": "doors.",
+  "start": 26.135,
+  "end": 26.475,
+  "f": 784
+ },
+ {
+  "word": "But",
+  "start": 26.475,
+  "end": 26.815,
+  "f": 794
+ },
+ {
+  "word": "sending",
+  "start": 26.815,
+  "end": 27.494,
+  "f": 804
+ },
+ {
+  "word": "the",
+  "start": 27.494,
+  "end": 27.833,
+  "f": 825
+ },
+ {
+  "word": "girls",
+  "start": 27.833,
+  "end": 28.173,
+  "f": 835
+ },
+ {
+  "word": "home",
+  "start": 28.173,
+  "end": 28.513,
+  "f": 845
+ },
+ {
+  "word": "spread",
+  "start": 28.513,
+  "end": 28.852,
+  "f": 855
+ },
+ {
+  "word": "it",
+  "start": 28.852,
+  "end": 29.192,
+  "f": 866
+ },
+ {
+  "word": "to",
+  "start": 29.192,
+  "end": 29.531,
+  "f": 876
+ },
+ {
+  "word": "their",
+  "start": 29.531,
+  "end": 29.871,
+  "f": 886
+ },
+ {
+  "word": "villages.",
+  "start": 29.871,
+  "end": 30.55,
+  "f": 896
+ },
+ {
+  "word": "Village",
+  "start": 30.74,
+  "end": 31.25,
+  "f": 922
+ },
+ {
+  "word": "after",
+  "start": 31.25,
+  "end": 31.76,
+  "f": 938
+ },
+ {
+  "word": "village",
+  "start": 31.76,
+  "end": 32.27,
+  "f": 953
+ },
+ {
+  "word": "caught",
+  "start": 32.27,
+  "end": 32.525,
+  "f": 968
+ },
+ {
+  "word": "the",
+  "start": 32.525,
+  "end": 32.78,
+  "f": 976
+ },
+ {
+  "word": "laughing",
+  "start": 32.78,
+  "end": 33.29,
+  "f": 983
+ },
+ {
+  "word": "sickness.",
+  "start": 33.29,
+  "end": 33.8,
+  "f": 999
+ },
+ {
+  "word": "Fourteen",
+  "start": 34.01,
+  "end": 34.646,
+  "f": 1020
+ },
+ {
+  "word": "schools",
+  "start": 34.646,
+  "end": 34.964,
+  "f": 1039
+ },
+ {
+  "word": "shut",
+  "start": 34.964,
+  "end": 35.282,
+  "f": 1049
+ },
+ {
+  "word": "down.",
+  "start": 35.282,
+  "end": 35.6,
+  "f": 1058
+ },
+ {
+  "word": "About",
+  "start": 35.89,
+  "end": 36.288,
+  "f": 1077
+ },
+ {
+  "word": "a",
+  "start": 36.288,
+  "end": 36.487,
+  "f": 1089
+ },
+ {
+  "word": "thousand",
+  "start": 36.487,
+  "end": 36.885,
+  "f": 1095
+ },
+ {
+  "word": "people",
+  "start": 36.885,
+  "end": 37.284,
+  "f": 1107
+ },
+ {
+  "word": "were",
+  "start": 37.284,
+  "end": 37.483,
+  "f": 1119
+ },
+ {
+  "word": "affected.",
+  "start": 37.483,
+  "end": 38.08,
+  "f": 1124
+ },
+ {
+  "word": "No",
+  "start": 38.29,
+  "end": 38.673,
+  "f": 1149
+ },
+ {
+  "word": "one",
+  "start": 38.673,
+  "end": 39.057,
+  "f": 1160
+ },
+ {
+  "word": "died,",
+  "start": 39.057,
+  "end": 39.44,
+  "f": 1172
+ },
+ {
+  "word": "and",
+  "start": 39.44,
+  "end": 39.823,
+  "f": 1183
+ },
+ {
+  "word": "doctors",
+  "start": 39.823,
+  "end": 40.59,
+  "f": 1195
+ },
+ {
+  "word": "found",
+  "start": 40.59,
+  "end": 40.973,
+  "f": 1218
+ },
+ {
+  "word": "no",
+  "start": 40.973,
+  "end": 41.357,
+  "f": 1229
+ },
+ {
+  "word": "poison",
+  "start": 41.357,
+  "end": 42.123,
+  "f": 1241
+ },
+ {
+  "word": "and",
+  "start": 42.123,
+  "end": 42.507,
+  "f": 1264
+ },
+ {
+  "word": "no",
+  "start": 42.507,
+  "end": 42.89,
+  "f": 1275
+ },
+ {
+  "word": "disease.",
+  "start": 42.89,
+  "end": 43.657,
+  "f": 1287
+ },
+ {
+  "word": "Tanganyika",
+  "start": 43.657,
+  "end": 45.19,
+  "f": 1310
+ },
+ {
+  "word": "had",
+  "start": 45.19,
+  "end": 45.573,
+  "f": 1356
+ },
+ {
+  "word": "won",
+  "start": 45.573,
+  "end": 45.957,
+  "f": 1367
+ },
+ {
+  "word": "its",
+  "start": 45.957,
+  "end": 46.34,
+  "f": 1379
+ },
+ {
+  "word": "independence",
+  "start": 46.34,
+  "end": 47.873,
+  "f": 1390
+ },
+ {
+  "word": "just",
+  "start": 47.873,
+  "end": 48.257,
+  "f": 1436
+ },
+ {
+  "word": "one",
+  "start": 48.257,
+  "end": 48.64,
+  "f": 1448
+ },
+ {
+  "word": "month",
+  "start": 48.64,
+  "end": 49.023,
+  "f": 1459
+ },
+ {
+  "word": "before.",
+  "start": 49.023,
+  "end": 49.79,
+  "f": 1471
+ },
+ {
+  "word": "Under",
+  "start": 50.15,
+  "end": 50.416,
+  "f": 1504
+ },
+ {
+  "word": "the",
+  "start": 50.416,
+  "end": 50.549,
+  "f": 1512
+ },
+ {
+  "word": "stress",
+  "start": 50.549,
+  "end": 50.682,
+  "f": 1516
+ },
+ {
+  "word": "of",
+  "start": 50.682,
+  "end": 50.815,
+  "f": 1520
+ },
+ {
+  "word": "a",
+  "start": 50.815,
+  "end": 50.948,
+  "f": 1524
+ },
+ {
+  "word": "world",
+  "start": 50.948,
+  "end": 51.081,
+  "f": 1528
+ },
+ {
+  "word": "changing",
+  "start": 51.081,
+  "end": 51.346,
+  "f": 1532
+ },
+ {
+  "word": "too",
+  "start": 51.346,
+  "end": 51.479,
+  "f": 1540
+ },
+ {
+  "word": "fast,",
+  "start": 51.479,
+  "end": 51.612,
+  "f": 1544
+ },
+ {
+  "word": "experts",
+  "start": 51.612,
+  "end": 51.878,
+  "f": 1548
+ },
+ {
+  "word": "say,",
+  "start": 51.878,
+  "end": 52.011,
+  "f": 1556
+ },
+ {
+  "word": "young",
+  "start": 52.011,
+  "end": 52.144,
+  "f": 1560
+ },
+ {
+  "word": "minds",
+  "start": 52.144,
+  "end": 52.277,
+  "f": 1564
+ },
+ {
+  "word": "broke,",
+  "start": 52.277,
+  "end": 52.41,
+  "f": 1568
+ },
+ {
+  "word": "together.",
+  "start": 52.74,
+  "end": 53.27,
+  "f": 1582
+ },
+ {
+  "word": "The",
+  "start": 53.46,
+  "end": 53.723,
+  "f": 1604
+ },
+ {
+  "word": "laughing",
+  "start": 53.723,
+  "end": 54.248,
+  "f": 1612
+ },
+ {
+  "word": "plague",
+  "start": 54.248,
+  "end": 54.51,
+  "f": 1627
+ },
+ {
+  "word": "faded",
+  "start": 54.51,
+  "end": 55.035,
+  "f": 1635
+ },
+ {
+  "word": "as",
+  "start": 55.035,
+  "end": 55.297,
+  "f": 1651
+ },
+ {
+  "word": "slowly",
+  "start": 55.297,
+  "end": 55.822,
+  "f": 1659
+ },
+ {
+  "word": "as",
+  "start": 55.822,
+  "end": 56.085,
+  "f": 1675
+ },
+ {
+  "word": "it",
+  "start": 56.085,
+  "end": 56.347,
+  "f": 1683
+ },
+ {
+  "word": "came.",
+  "start": 56.347,
+  "end": 56.61,
+  "f": 1690
+ },
+ {
+  "word": "It",
+  "start": 56.82,
+  "end": 57.066,
+  "f": 1705
+ },
+ {
+  "word": "is",
+  "start": 57.066,
+  "end": 57.311,
+  "f": 1712
+ },
+ {
+  "word": "still",
+  "start": 57.311,
+  "end": 57.557,
+  "f": 1719
+ },
+ {
+  "word": "the",
+  "start": 57.557,
+  "end": 57.803,
+  "f": 1727
+ },
+ {
+  "word": "strangest",
+  "start": 57.803,
+  "end": 58.294,
+  "f": 1734
+ },
+ {
+  "word": "epidemic",
+  "start": 58.294,
+  "end": 59.276,
+  "f": 1749
+ },
+ {
+  "word": "that",
+  "start": 59.276,
+  "end": 59.522,
+  "f": 1778
+ },
+ {
+  "word": "never",
+  "start": 59.522,
+  "end": 60.013,
+  "f": 1786
+ },
+ {
+  "word": "killed",
+  "start": 60.013,
+  "end": 60.459,
+  "f": 1800
+ },
+ {
+  "word": "anyone.",
+  "start": 60.459,
+  "end": 60.95,
+  "f": 1814
+ }
+]

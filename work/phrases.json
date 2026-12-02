@@ -1,0 +1,310 @@
+[
+ {
+  "text": "In January 1962,",
+  "start": 0.06,
+  "end": 3.263,
+  "f0": 2,
+  "f1": 98,
+  "segments": [
+   0,
+   1
+  ]
+ },
+ {
+  "text": "three schoolgirls in Tanganyika started laughing,",
+  "start": 3.263,
+  "end": 6.22,
+  "f0": 98,
+  "f1": 187,
+  "segments": [
+   0,
+   1
+  ]
+ },
+ {
+  "text": "and could not stop.",
+  "start": 6.44,
+  "end": 7.6,
+  "f0": 193,
+  "f1": 228,
+  "segments": [
+   1,
+   2
+  ]
+ },
+ {
+  "text": "It was not joy.",
+  "start": 7.9,
+  "end": 8.96,
+  "f0": 237,
+  "f1": 269,
+  "segments": [
+   2,
+   3
+  ]
+ },
+ {
+  "text": "The laughter came with tears,",
+  "start": 9.27,
+  "end": 10.999,
+  "f0": 278,
+  "f1": 330,
+  "segments": [
+   3,
+   4
+  ]
+ },
+ {
+  "text": "fainting,",
+  "start": 10.999,
+  "end": 11.575,
+  "f0": 330,
+  "f1": 347,
+  "segments": [
+   3,
+   4
+  ]
+ },
+ {
+  "text": "and panic.",
+  "start": 11.575,
+  "end": 12.44,
+  "f0": 347,
+  "f1": 373,
+  "segments": [
+   3,
+   4
+  ]
+ },
+ {
+  "text": "Within weeks,",
+  "start": 12.63,
+  "end": 13.53,
+  "f0": 379,
+  "f1": 406,
+  "segments": [
+   4,
+   5
+  ]
+ },
+ {
+  "text": "95 of their school's 159 pupils were caught in laughing fits.",
+  "start": 13.53,
+  "end": 19.53,
+  "f0": 406,
+  "f1": 586,
+  "segments": [
+   4,
+   5
+  ]
+ },
+ {
+  "text": "Some laughed for hours.",
+  "start": 19.71,
+  "end": 20.33,
+  "f0": 591,
+  "f1": 610,
+  "segments": [
+   5,
+   6
+  ]
+ },
+ {
+  "text": "A few,",
+  "start": 20.61,
+  "end": 21.005,
+  "f0": 618,
+  "f1": 630,
+  "segments": [
+   6,
+   7
+  ]
+ },
+ {
+  "text": "by some accounts,",
+  "start": 21.005,
+  "end": 21.795,
+  "f0": 630,
+  "f1": 654,
+  "segments": [
+   6,
+   7
+  ]
+ },
+ {
+  "text": "for days.",
+  "start": 21.795,
+  "end": 22.19,
+  "f0": 654,
+  "f1": 666,
+  "segments": [
+   6,
+   7
+  ]
+ },
+ {
+  "text": "On March 18,",
+  "start": 22.4,
+  "end": 23.758,
+  "f0": 672,
+  "f1": 713,
+  "segments": [
+   7,
+   8
+  ]
+ },
+ {
+  "text": "the school gave up and closed its doors.",
+  "start": 23.758,
+  "end": 26.475,
+  "f0": 713,
+  "f1": 794,
+  "segments": [
+   7,
+   8
+  ]
+ },
+ {
+  "text": "But sending the girls home spread it to their villages.",
+  "start": 26.475,
+  "end": 30.55,
+  "f0": 794,
+  "f1": 916,
+  "segments": [
+   7,
+   8
+  ]
+ },
+ {
+  "text": "Village after village caught the laughing sickness.",
+  "start": 30.74,
+  "end": 33.8,
+  "f0": 922,
+  "f1": 1014,
+  "segments": [
+   8,
+   9
+  ]
+ },
+ {
+  "text": "Fourteen schools shut down.",
+  "start": 34.01,
+  "end": 35.6,
+  "f0": 1020,
+  "f1": 1068,
+  "segments": [
+   9,
+   10
+  ]
+ },
+ {
+  "text": "About a thousand people were affected.",
+  "start": 35.89,
+  "end": 38.08,
+  "f0": 1077,
+  "f1": 1142,
+  "segments": [
+   10,
+   11
+  ]
+ },
+ {
+  "text": "No one died,",
+  "start": 38.29,
+  "end": 39.44,
+  "f0": 1149,
+  "f1": 1183,
+  "segments": [
+   11,
+   12
+  ]
+ },
+ {
+  "text": "and doctors found no poison and no disease.",
+  "start": 39.44,
+  "end": 43.657,
+  "f0": 1183,
+  "f1": 1310,
+  "segments": [
+   11,
+   12
+  ]
+ },
+ {
+  "text": "Tanganyika had won its independence just one month before.",
+  "start": 43.657,
+  "end": 49.79,
+  "f0": 1310,
+  "f1": 1494,
+  "segments": [
+   11,
+   12
+  ]
+ },
+ {
+  "text": "Under the stress of a world changing too fast,",
+  "start": 50.15,
+  "end": 51.612,
+  "f0": 1504,
+  "f1": 1548,
+  "segments": [
+   12,
+   13
+  ]
+ },
+ {
+  "text": "experts say,",
+  "start": 51.612,
+  "end": 52.011,
+  "f0": 1548,
+  "f1": 1560,
+  "segments": [
+   12,
+   13
+  ]
+ },
+ {
+  "text": "young minds broke,",
+  "start": 52.011,
+  "end": 52.41,
+  "f0": 1560,
+  "f1": 1572,
+  "segments": [
+   12,
+   13
+  ]
+ },
+ {
+  "text": "together.",
+  "start": 52.74,
+  "end": 53.27,
+  "f0": 1582,
+  "f1": 1598,
+  "segments": [
+   13,
+   14
+  ]
+ },
+ {
+  "text": "The laughing plague faded as slowly as it came.",
+  "start": 53.46,
+  "end": 56.61,
+  "f0": 1604,
+  "f1": 1698,
+  "segments": [
+   14,
+   15
+  ]
+ },
+ {
+  "text": "It is still the strangest epidemic that never killed anyone.",
+  "start": 56.82,
+  "end": 60.95,
+  "f0": 1705,
+  "f1": 1828,
+  "segments": [
+   15,
+   17
+  ]
+ }
+]
